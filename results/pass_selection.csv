@@ -1,0 +1,7 @@
+,mean_reduction
+"oracle (best pass, hindsight)",0.16372290309243814
+random-forest picks argmax,0.14703498985780974
+ridge picks argmax,0.14619048567739595
+grad-boosting picks argmax,0.14331924496775317
+always gvn (best fixed pass),0.12389146741152336
+random pass,0.024630125345298976
